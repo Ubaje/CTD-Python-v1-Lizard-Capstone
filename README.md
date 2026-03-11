@@ -156,3 +156,5 @@ so            REAL
 - **SQLite** — local database storage
 - **Streamlit** — dashboard framework
 - **Plotly** — interactive charts
+
+![alt text](screenshot-1.png)
